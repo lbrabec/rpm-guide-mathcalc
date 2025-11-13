@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 void print_usage(const char *progname) {
     printf("Usage: %s <operation> <num1> <num2>\n", progname);
